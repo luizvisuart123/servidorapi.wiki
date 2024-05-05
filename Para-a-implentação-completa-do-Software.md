@@ -3,9 +3,11 @@
 Criar o projeto Spring Boot:
 Utilize o Spring Initializr ou seu IDE favorito para criar um novo projeto Spring Boot.
 Selecione as dependências spring-web, spring-boot-starter-data-jpa, h2 e lombok.
+
 Configurar o banco de dados H2:
 Defina as propriedades de conexão com o banco de dados H2 em application.properties.
 Crie as tabelas Usuario, CalculoAgua e CalculoIMC no banco de dados H2 usando scripts SQL ou JPA.
+
 Criar entidades JPA:
 Crie classes Java para representar as entidades Usuario, CalculoAgua e CalculoIMC.
 Anote as classes com as anotações JPA adequadas, como @Entity, @Table, @Id, etc.
